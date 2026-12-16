@@ -1,0 +1,28 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+.cargo/credentials
+.cargo/credentials.toml
+
+# Build output and local caches
+target/
+node_modules/
+dist/
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated research data and model weights
+/training/checkpoints/
+/training/runs/
+/training/datasets/
+*.pt
+*.pth
+*.safetensors
